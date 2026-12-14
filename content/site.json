@@ -1,0 +1,235 @@
+{
+  "meta": {
+    "title": "Dr. Kalyani Neve | HOD,Computer Applications",
+    "description": "Teaching, research and publications of Dr. Kalyani Neve.",
+    "footer": "Built with Next.js"
+  },
+  "theme": {
+    "primary": "#1e40af",
+    "accent": "#f59e0b",
+    "background": "light",
+    "font": "modern",
+    "layout": "classic",
+    "rounded": true,
+    "effect3d": "waves",
+    "spline": ""
+  },
+  "profile": {
+    "name": "Dr. Kalyani Neve",
+    "role": "HOD, Computer Application",
+    "institution": "G H raisoni College of Engineering and Management, Jalgaon",
+    "tagline": "Empowering Minds, Inspiring Innovation, Leading with Knowledge.",
+    "photo": "/profile.jpg",
+    "email": "kalyani.neve@raisoni.net",
+    "phone": "7709045009",
+    "location": "Jalgaon,Maharashtra,India",
+    "ctaText": "Get in touch",
+    "ctaLink": "https://www.linkedin.com/in/kalyani-neve-862a4914b/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BzmcMgVoDSjKNhcWC7mnfSQ%3D%3D",
+    "links": [
+      {
+        "label": "LinkedIn",
+        "url": "https://www.linkedin.com/in/kalyani-neve-862a4914b/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BzmcMgVoDSjKNhcWC7mnfSQ%3D%3D"
+      },
+      {
+        "label": "Google Scholar",
+        "url": "https://scholar.google.com/citations?user=GRKu9U8AAAAJ&hl=en"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "about",
+      "type": "text",
+      "title": "About Me",
+      "visible": true,
+      "body": "# Prof. Kalyani Nandakishor Neve\n**Head of Department – Computer Applications**\nG H Raisoni College of Engineering and Management, Jalgaon, Maharashtra\n\n## Professional Profile\n\nProf. Kalyani Nandakishor Neve is an accomplished academician, researcher, and academic leader with over 15 years of experience in higher education. She is currently serving as the Head of the Department of Computer Applications at G H Raisoni College of Engineering and Management, Jalgaon.\n\nShe holds a Bachelor of Science in Computer Science, Master of Computer Applications (MCA), and Bachelor of Laws (LL.B.) from Kavayitri Bahinabai Chaudhari North Maharashtra University, Jalgaon. She has successfully completed her Ph.D., reflecting her commitment to academic excellence and research.\n\nHer areas of academic interest include Computer Applications, Artificial Intelligence, Cybersecurity, Emerging Technologies, Research and Innovation, and Higher Education. She has been actively involved in curriculum development, academic planning, institutional quality initiatives, faculty development programmes, and student-centric activities.\n\nShe has authored books in the field of Computer Science, including *Compiler Construction* and *Design and Analysis of Algorithms*. Her research contributions include 35 research publications and 20 copyrights. She has also received several recognitions for her academic contributions, including the Best Paper Award (2012), Best Faculty Member Award (2019), and Best Teacher Award (2023).\n\nAs Head of the Department, she plays an active role in academic leadership, faculty mentoring, curriculum implementation, research promotion, industry interaction, and organizing national-level academic and technical events. She has contributed to organizing conferences, Faculty Development Programmes (FDPs), workshops, hackathons, and various student development initiatives.\n\nShe strongly believes in outcome-based education, experiential learning, research-driven teaching, and continuous professional development. Her vision is to nurture competent, innovative, ethical, and industry-ready graduates who can contribute meaningfully to society and technological advancement.",
+      "items": []
+    },
+    {
+      "id": "research",
+      "type": "tags",
+      "title": "Research Interests",
+      "visible": true,
+      "body": "",
+      "items": [
+        "Machine Learning",
+        "AI in Education",
+        "Natural Language Processing",
+        "Learning Analytics"
+      ]
+    },
+    {
+      "id": "experience",
+      "type": "timeline",
+      "title": "Experience",
+      "visible": true,
+      "body": "",
+      "items": [
+        {
+          "title": "Head of Department – Computer Applications",
+          "subtitle": "G H Raisoni College of Engineering and Management, Jalgaon",
+          "period": "2011 - Present",
+          "description": "Lead the department, mentor faculty, and drive curriculum and research initiatives."
+        },
+        {
+          "title": "Associate Professor",
+          "subtitle": "G H Raisoni College of Engineering and Management, Jalgaon",
+          "period": "2019 - Present",
+          "description": "Teach Machine Learning and Data Structures; coordinate final-year projects."
+        },
+        {
+          "title": "Assistant Professor",
+          "subtitle": "G H Raisoni College of Engineering and Management, Jalgaon",
+          "period": "2013 - 2019",
+          "description": "Taught programming in C, Java and Python to first- and second-year students."
+        }
+      ]
+    },
+    {
+      "id": "education",
+      "type": "timeline",
+      "title": "Education",
+      "visible": true,
+      "body": "",
+      "items": [
+        {
+          "title": "Ph.D. in Computer Science",
+          "subtitle": "Kavayitri Bahinabai Chaudhari North Maharashtra University, Jalgaon",
+          "period": "2026",
+          "description": "Doctoral research in Computer Science."
+        },
+        {
+          "title": "Bachelor of Laws (LL.B.)",
+          "subtitle": "Kavayitri Bahinabai Chaudhari North Maharashtra University, Jalgaon",
+          "period": "2021",
+          "description": ""
+        },
+        {
+          "title": "Master of Computer Applications (MCA)",
+          "subtitle": "Kavayitri Bahinabai Chaudhari North Maharashtra University, Jalgaon",
+          "period": "2009",
+          "description": ""
+        },
+        {
+          "title": "Bachelor of Science in Computer Science",
+          "subtitle": "Kavayitri Bahinabai Chaudhari North Maharashtra University, Jalgaon",
+          "period": "2006",
+          "description": ""
+        }
+      ]
+    },
+    {
+      "id": "courses",
+      "type": "cards",
+      "title": "Courses I Teach",
+      "visible": true,
+      "body": "",
+      "items": [
+        {
+          "title": "Machine Learning",
+          "description": "Supervised and unsupervised learning with weekly Python labs.",
+          "link": "",
+          "tags": [
+            "B.Tech",
+            "Semester 6"
+          ]
+        },
+        {
+          "title": "Data Structures",
+          "description": "Arrays to graphs, taught through visual problem solving.",
+          "link": "",
+          "tags": [
+            "B.Tech",
+            "Semester 3"
+          ]
+        },
+        {
+          "title": "AI Tools for Teachers",
+          "description": "A faculty workshop on using AI assistants in everyday teaching.",
+          "link": "",
+          "tags": [
+            "Workshop"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "publications",
+      "type": "list",
+      "title": "Publications",
+      "visible": true,
+      "body": "Based on the information I currently have, the following are my known scholarly contributions:\n\n### Publications & Research Contributions\n\n1. **Compiler Design Fundamentals** – Book authored. ISBN: 978-93-5757-324-5.\n2. **Compiler Construction** – Book authored.\n3. **Design and Analysis of Algorithms** – Book authored.\n4. **Research Paper – 4th International Conference on Innovation, Technology and Entrepreneurship (ITE 2024–2025).**\n5. **Research on Sustainable Practices in Engineering and Management Institutions to Enhance the Quality of Education in the View of NEP 2020.**\n6. **Research on Adoption of AI in Human Resource Practices: An Analytical Study of Higher Education Institutions in Jalgaon District.**\n\n### Research Profile\n\n- 35 Research Publications\n- 20 Copyrights\n- Best Paper Award (2012)\n\n*Note: Items 5 and 6 are known research topics, not confirmed publication titles. The conference contribution is known, but its exact paper title is not available.*",
+      "items": [
+        {
+          "title": "Compiler Design Fundamentals",
+          "subtitle": "Book authored · ISBN: 978-93-5757-324-5",
+          "year": "",
+          "link": ""
+        },
+        {
+          "title": "Compiler Construction",
+          "subtitle": "Book authored",
+          "year": "",
+          "link": ""
+        },
+        {
+          "title": "Design and Analysis of Algorithms",
+          "subtitle": "Book authored",
+          "year": "",
+          "link": ""
+        },
+        {
+          "title": "4th International Conference on Innovation, Technology and Entrepreneurship (ITE 2024–2025)",
+          "subtitle": "Research paper",
+          "year": "2024–2025",
+          "link": ""
+        },
+        {
+          "title": "Sustainable Practices in Engineering and Management Institutions to Enhance the Quality of Education in the View of NEP 2020",
+          "subtitle": "Research topic",
+          "year": "",
+          "link": ""
+        },
+        {
+          "title": "Adoption of AI in Human Resource Practices: An Analytical Study of Higher Education Institutions in Jalgaon District",
+          "subtitle": "Research topic",
+          "year": "",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "id": "highlights",
+      "type": "stats",
+      "title": "Highlights",
+      "visible": true,
+      "body": "",
+      "items": [
+        {
+          "value": "12+",
+          "label": "Years teaching"
+        },
+        {
+          "value": "1500+",
+          "label": "Students taught"
+        },
+        {
+          "value": "15",
+          "label": "Research papers"
+        },
+        {
+          "value": "40",
+          "label": "Projects guided"
+        }
+      ]
+    },
+    {
+      "id": "contact",
+      "type": "contact",
+      "title": "Contact",
+      "visible": true,
+      "body": "Happy to talk about collaborations, guest lectures and student projects.",
+      "items": []
+    }
+  ]
+}
